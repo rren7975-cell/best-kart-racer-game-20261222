@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>NEON DRIFT GP — Kart Chaos</title>
+<meta name="description" content="A neon kart racer in your browser: 8 karts, 3 tracks, drift-to-boost, item warfare and a Grand Prix cup.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏎️</text></svg>">
+</head>
+<body>
+<main id="wrap">
+  <canvas id="game" width="1280" height="720" aria-label="NEON DRIFT GP kart racing game"></canvas>
+  <div id="touch" aria-hidden="true">
+    <div class="pad left">
+      <button id="t-left">◀</button><button id="t-right">▶</button>
+    </div>
+    <div class="pad right">
+      <button id="t-item">🎁</button><button id="t-drift">🌀</button>
+      <button id="t-brake">▼</button><button id="t-gas">▲</button>
+    </div>
+  </div>
+  <p id="hint">←→ steer · ↑ gas · ↓ brake · <b>SHIFT</b> drift, release for boost · <b>SPACE</b> item · P pause · M mute</p>
+</main>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>
